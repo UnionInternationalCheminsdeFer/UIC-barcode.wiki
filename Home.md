@@ -1,4 +1,6 @@
-Welcome to the UIC-barcode wiki!
+## Welcome to the UIC-barcode wiki!
+
+### encoding and decoding of the barcode content
 
 The UIC barcode project provides a library to encode and decode the bar code content of bar codes according to the UIC IRS 90918-9 and the EU TAP-TSI TD B.5.
 
@@ -12,7 +14,7 @@ IRS 90918-9 specifies two different types of header frames, the Static Frame and
 
 - [HowTo decode the content](./HowTo-decode-a-barcode)
 
-## barcode creation
+### barcode creation
 
 The writing of the bar code is out of scope of the library as there are other solutions available:
 
