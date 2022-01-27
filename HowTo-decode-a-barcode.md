@@ -3,7 +3,7 @@
 The decoding can decode both types of frames and different versions of FCB and dynamic content
 
 ```java
-        Decoder deccoder = new Decoder(byteArrayFromBarcode);
+        Decoder decoder = new Decoder(byteArrayFromBarcode);
 ```
 ## 2. validate the signature of level 1 (in case of the static frame the only signature)
 
@@ -34,9 +34,14 @@ Validate the level 1 signature (the only signature in a static frame barcode). R
 ```java
 	IUicRailTicket ticket = decoder.getUicTicket();
         TicketLayout layout =  decoder.getLayout();
+
+        StaticFrame staticFrame = decoder.getStaticFrame() 
+        IDynamicFrame dynamicFrame = decoder.getDynamicFrame()
 ```
 
 4. (dynamic frame only) Get the dynamic content
+
+Get the decoded content from the dynamic content part and the complete frame content.
 
 ```java
  	IUicDynamicContent dynamicContent = decoder.getDynamicContent()
@@ -48,6 +53,9 @@ Validate the level 1 signature (the only signature in a static frame barcode). R
 
 ```java
         int signatureCheckResult = decoder.validateLevel2();
+
+        //using a specific Provider of the signature algorithm:
+        int signatureCheckResult = decoder.validateLevel2(<provider>);   
 ```
 
 
