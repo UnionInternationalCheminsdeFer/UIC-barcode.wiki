@@ -22,7 +22,14 @@ FCB Flexible Content Barcode - a structured ticket data format
         Encoder encoder = new Encoder(ticket, layout, Encoder.UIC_BARCODE_TYPE_CLASSIC, <frame version>, <FCB version>);
 ```
 
-## 3. Add data for the static frame header
+Add proprietary data to the static frame
+
+```java
+       ArrayList<DataRecord> dataRecords = encoder.getStaticFrame().getDataRecords();
+       dataRecords.add(<myProprietaryDataRecord>)
+```
+
+## 3. Add data for the static frame parameter
 
 ```java
         encoder.setStaticHeaderParams(<ticketId>, <Language>);
