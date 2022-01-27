@@ -36,7 +36,7 @@ Validate the level 1 signature (the only signature in a static frame barcode). R
         TicketLayout layout =  decoder.getLayout();
 
         StaticFrame staticFrame = decoder.getStaticFrame() 
-        IDynamicFrame dynamicFrame = decoder.getDynamicFrame()
+        IDynamicFrame dynamicHeader = decoder.getDynamicFrame()
 ```
 
 4. (dynamic frame only - upcoming version) Get the dynamic content
