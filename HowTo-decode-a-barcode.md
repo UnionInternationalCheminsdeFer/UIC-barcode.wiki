@@ -1,6 +1,6 @@
 ## 1. Decode the the content
 
-The decoding can decode both types of frames and different versions of FCB and dynamic content
+The decoding can decode both types of frames and different versions of FCB and dynamic content. The decoding of the content is done by the Decoder in this step.
 
 ```java
         Decoder decoder = new Decoder(byteArrayFromBarcode);
