@@ -10,7 +10,7 @@ IRS 90918-9 specifies two different types of header frames, the Static Frame and
 
 - [HowTo encode the dynamic frame level 2](./ToDo)
 
-- [HowTo decode the content](./ToDo)
+- [HowTo decode the content](./HowTo-decode-a-barcode)
 
 ## barcode creation
 
