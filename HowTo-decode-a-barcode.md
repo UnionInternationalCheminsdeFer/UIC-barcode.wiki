@@ -39,7 +39,7 @@ Validate the level 1 signature (the only signature in a static frame barcode). R
         IDynamicFrame dynamicFrame = decoder.getDynamicFrame()
 ```
 
-4. (dynamic frame only) Get the dynamic content
+4. (dynamic frame only - upcoming version) Get the dynamic content
 
 Get the decoded content from the dynamic content part and the complete frame content.
 
@@ -47,7 +47,7 @@ Get the decoded content from the dynamic content part and the complete frame con
  	IUicDynamicContent dynamicContent = decoder.getDynamicContent()
 ```
 
-5. (dynamic frame only) Validate the level 2 signature
+5. (dynamic frame only - upcoming version) Validate the level 2 signature
 
 Validate the level 1 signature (the only signature in a static frame barcode). Result codes are listed in class Constants.
 
