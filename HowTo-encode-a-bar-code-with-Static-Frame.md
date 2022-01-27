@@ -8,13 +8,13 @@ FCB Flexible Content Barcode - a structured ticket data format
 ### TLB
 ```java
         TicketLayout layout = new TicketLayout();
-        // add your content to the FBC ticket descrition
+        // add your content to the ticket layout
 ```
 
 ### FCB
 ```java
         IUicRailTicket ticket = new SimpleUicRailTicket();
-    	// add your content to the FBC ticket descrition
+    	// add your content to the FBC ticket description
 ```
 ## 2. Create an Encoder and add the ticket data and/or ticket layout data and the version of the frame and the version of the FCB ticket data 
 
@@ -22,17 +22,17 @@ FCB Flexible Content Barcode - a structured ticket data format
         Encoder encoder = new Encoder(ticket, layout, Encoder.UIC_BARCODE_TYPE_CLASSIC, <frame version>, <FCB version>);
 ```
 
-## 2. Add data for the static frame header
+## 3. Add data for the static frame header
 
 ```java
         encoder.setStaticHeaderParams(<ticketId>, <Language>);
 ```
-## 3. Sign the data
+## 4. Sign the data
 
 ```java
        encoder.signLevel1("1080", keyPair.getPrivate(), <algorithm OID>, <keyId>);
 ```
-## 4. Encode the data
+## 5. Encode the data
 
 ```java
        byte[] encoded = encoder.encode();
