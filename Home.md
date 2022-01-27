@@ -16,7 +16,7 @@ IRS 90918-9 specifies two different types of header frames, the Static Frame and
 
 The writing of the bar code is out of scope of the library as there are other solutions available:
 
-###e.g. ZXing:
+### e.g. ZXing:
 
 ```java
 		String contents = new String(content,StandardCharsets.ISO_8859_1);
