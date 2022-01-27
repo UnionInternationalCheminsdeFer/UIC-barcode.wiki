@@ -39,10 +39,10 @@ Add proprietary data to the static frame
 The data can be signed. The Provider of the signature algortm can be provided to use a dedicated provider for the signature. If no provider is indicated the first provider that can handle the signature algorithm is used. There needs to ba a provider reigstered which can handle the signature.
 
 ```java
-       encoder.signLevel1("1080", keyPair.getPrivate(), <algorithm OID>, <keyId>);
+       encoder.signLevel1(<SecurityProvider RICS code>, keyPair.getPrivate(), <algorithm OID>, <keyId>);
 ```
 ```java
-       encoder.signLevel1("1080", keyPair.getPrivate(), <algorithm OID>, <keyId>, <provider>);
+       encoder.signLevel1(<SecurityProvider RICS code>, keyPair.getPrivate(), <algorithm OID>, <keyId>, <provider>);
 ```
 
 ## 5. Encode the data
