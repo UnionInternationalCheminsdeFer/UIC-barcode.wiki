@@ -15,7 +15,7 @@ Take the keyId from the static or dynamic frame and take the keyId to select the
       decoder.getDynamicHeader().getLevel2Data().getLevel1Data().getKeyId();
 
       //with static frame
-      dec.getStaticFrame().getSignatureKey()
+      decoder.getStaticFrame().getSignatureKey()
 
       //planned for next version 
       String keyId = decoder.getLevel1KeyId();
