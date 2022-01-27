@@ -1,0 +1,55 @@
+## 1. Decode the the content
+
+The decoding can decode both types of frames and different versions of FCB and dynamic content
+
+```java
+        Decoder deccoder = new Decoder(byteArrayFromBarcode);
+```
+## 2. validate the signature of level 1 (in case of the static frame the only signature)
+
+Take the keyId from the static or dynamic frame and take the keyId to select the appropriate public key
+
+
+```java
+      //with dynamic frame
+      decoder.getDynamicHeader().getLevel2Data().getLevel1Data().getKeyId();
+
+      //with static frame
+      dec.getStaticFrame().getSignatureKey()
+
+      //planned for next version 
+      String keyId = decoder.getLevel1KeyId();
+```
+
+Validate the level 1 signature (the only signature in a static frame barcode). Result codes are listed in class Constants.
+
+```java
+       int signatureCheckResult = decoder.validateLevel1(<publicKey>,<signing Algorithm OID (not needed for dynamic frames)>);
+
+       //using a specific Provider of the signature algorithm:
+       int signatureCheckResult = decoder.validateLevel1(<publicKey>,<signing Algorithm OID (not needed for dynamic frames)>, <provider>);
+```
+3. Get the content
+
+```java
+	IUicRailTicket ticket = decoder.getUicTicket();
+        TicketLayout layout =  decoder.getLayout();
+```
+
+4. (dynamic frame only) Get the dynamic content
+
+```java
+ 	IUicDynamicContent dynamicContent = dec.getDynamicContent()
+```
+
+5. (dynamic frame only) Validate the level 2 signature
+
+Validate the level 1 signature (the only signature in a static frame barcode). Result codes are listed in class Constants.
+
+```java
+        int signatureCheckResult = dec.validateLevel2();
+```
+
+
+
+
