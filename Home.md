@@ -11,3 +11,25 @@ IRS 90918-9 specifies two different types of header frames, the Static Frame and
 - [HowTo encode the dynamic frame level 2](./ToDo)
 
 - [HowTo decode the content](./ToDo)
+
+## barcode creation
+
+The writing of the bar code is out of scope of the library as there are other solutions available:
+
+###e.g. ZXing:
+
+```java
+		String contents = new String(content,StandardCharsets.ISO_8859_1);
+		
+		AztecWriter aztecWriter = new AztecWriter();
+		HashMap<EncodeHintType,Object> hints = new HashMap<EncodeHintType,Object>();
+		hints.put(EncodeHintType.ERROR_CORRECTION,Integer.toString(errorBits));
+		
+		BitMatrix bitMatrix = aztecWriter.encode(contents, BarcodeFormat.AZTEC, 100, 100, hints);
+	
+		if (bitMatrix == null) return null;
+		return  MatrixToImageWriter.toBufferedImage(bitMatrix);
+```
+
+
+ 
