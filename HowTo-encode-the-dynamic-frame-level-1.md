@@ -38,7 +38,7 @@ The data can be signed. The Provider of the signature algortm can be provided to
 
 ## 5. Encode the data
 
-### complete dynamic frame including level 1 content and signatures 
+### complete dynamic frame including level 1 content and signature 
 
 ```java
        byte[] encoded = encoder.encode();
