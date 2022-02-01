@@ -20,7 +20,7 @@ upcoming next version branch 1.2.14
         IUicDynamicContent dynamicContent = new SimpleUicDynamicContent();
         //populate your dynamic content
 
-        enc.setDynamicData(dnamicContent);	
+        enc.setDynamicData(dynamicContent);	
 ```
 
 ## 3. Sign level 2
