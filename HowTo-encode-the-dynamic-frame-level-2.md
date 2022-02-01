@@ -27,8 +27,12 @@ upcomiong next version branch 1.2.14
 
 Note: level 2 algorithm his already fixed by the level 1 data and signature
 
+The Provider of the signature algorithm implementation can be provided to use a dedicated provider for the signature. If no provider is indicated the first provider that can handle the signature algorithm is used. There needs to be a provider registered which can handle the signature.
+
 ```java
        	enc.signLevel2(keyPairLevel2.getPrivate());
+
+	enc.signLevel2(keyPairLevel2.getPrivate(),<provider>);
 ```
 
 ## 4. Encode the dynamic frame
