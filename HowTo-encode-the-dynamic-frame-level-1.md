@@ -49,6 +49,6 @@ The data can be signed. The Provider of the signature algortm can be provided to
 ### level 1 data only
 
 ```java
-        byte[] encoded = encoder.getEncodedLevel1Data();
+        byte[] encodedLevel1Data = encoder.getEncodedLevel1Data();
         byte[] signatureLevel1Data = encoder.getDynamicFrame().getLevel2Data().getLevel1Signature();
 ```
