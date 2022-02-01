@@ -1,4 +1,4 @@
-upcomiong next version branch 1.2.14
+upcoming next version branch 1.2.14
 
 ## 1. Create an encoder for level 2
 
