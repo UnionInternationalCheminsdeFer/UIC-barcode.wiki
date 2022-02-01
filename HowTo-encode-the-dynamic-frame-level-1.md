@@ -1,3 +1,5 @@
+next version branch 1.2.14
+
 ## 1. Preparing the content of the ticket
 
 Prepare the ticket data as FCB Flexible Content Barcode
