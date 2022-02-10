@@ -1,5 +1,3 @@
-upcoming next version branch 1.2.14
-
 ## 1. Create an encoder for level 2
 
 ### from encoded level 1 data and the level 1 signature:
