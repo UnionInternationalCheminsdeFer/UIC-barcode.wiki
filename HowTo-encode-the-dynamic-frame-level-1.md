@@ -19,7 +19,16 @@ Prepare the ticket data as FCB Flexible Content Barcode
 ```java
 	encoder.setLevel1Algs(<level 1 signature algorithm OID>, <level 1 key pair algorithm OID>);
 	encoder.setLevel2Algs(<level 1 signature algorithm OID>, <level 1 key pair algorithm OID>,keyPairLevel2.getPublic());
+        encoder.setLevel2Algs(<level 1 signature algorithm OID>, <level 1 key pair algorithm OID>,keyPairLevel2.getPublic(), <public key encoding>);
+```
+The level 2 public key will by default be encoded according to X.509 specification. For eliptic curve public keys it is possible to specify a different public key encoding:
+
+- Encoding according to X.509 specificatuion (Default): ECPublicKeyEncoder.ENCODING_X509 = "X509"
+- Encoding according to X9.62 uncompressed: ECPublicKeyEncoder.ENCODING_X962_UNCOMPESSED = "X962_UNCOMPRESSED"
+- Encoding according to X9.62 compressed: ECPublicKeyEncoder.ENCODING_X962_COMPESSED = "X962_COMPRESSED"    
  
+ 
+```java
 	encoder.getDynamicFrame().getLevel2Data().getLevel1Data().setEndOfBarcodeValidity(<end of bar code validity>);
 	encoder.getDynamicFrame().getLevel2Data().getLevel1Data().setValidityDuration(<validity duration for level 2>);
 ```
