@@ -14,6 +14,8 @@ IRS 90918-9 specifies two different types of header frames, the Static Frame and
 
 - [HowTo decode the content](./HowTo-decode-a-barcode)
 
+- [Support for Eliptic Curve Signatures](./support-for-Eliptic-Curve-signatures)
+
 ### barcode creation
 
 The writing of the bar code is out of scope of the library as there are other solutions available:
