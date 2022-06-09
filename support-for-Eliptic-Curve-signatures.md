@@ -22,7 +22,7 @@ The algorithm type can be separate for the key generator algorithm and the signa
 
 ### Mapping algorithm OIDs to curve name
 
-The curve names are required to decode an X9.62 encoded public key. The mapping of algorithm OIDs to curve names in included in EllipticCurveNames. You can add your own mapping in case you use a security provider that uses a different curve name:
+The curve names are required to decode an X9.62 encoded public key and to validate whether a security provider supports the curve. The mapping of algorithm OIDs to curve names in included in EllipticCurveNames. You can add your own mapping in case you use a security provider that uses a different curve name:
 
 ```java
 
