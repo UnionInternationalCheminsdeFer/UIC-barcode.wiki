@@ -2,7 +2,11 @@
 
 Eliptic Curves are supported by the libraries but there are some specialties to be considered when using Eliptic Curve signatures. 
 
-These specialities are related to the mapping of algorithm OIDs to algorithm names and curve names. The bar code contains the algorithm OIDs but the java security API usually works with (proprietary) names of curves and Algorithms.
+One of these specialities is related to the mapping of algorithm OIDs to algorithm names and curve names. The bar code contains the algorithm OIDs but the java security API usually works with (proprietary) names of curves and Algorithms.
+
+Onother specialty is the behaviour of security providers who tend not to be interoperable with key objects from other providers. 
+
+It is therefore strongly recommendend to use the library functions with a specified provider only.
 
 ### Mapping algorithm OIDs to algorithm name
 
