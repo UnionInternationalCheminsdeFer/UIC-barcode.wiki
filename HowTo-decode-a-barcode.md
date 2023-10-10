@@ -47,15 +47,15 @@ Get the decoded content from the dynamic content part and the complete frame con
  	IUicDynamicContent dynamicContent = decoder.getDynamicContent()
 ```
 
-5. (dynamic frame only - upcoming version) Validate the level 2 signature
+5. (dynamic frame only) Validate the level 1 signature
 
 Validate the level 1 signature (the only signature in a static frame barcode). Result codes are listed in class Constants.
 
 ```java
-        int signatureCheckResult = decoder.validateLevel2();
+        int signatureCheckResult = decoder.validateLevel1();
 
         //using a specific Provider of the signature algorithm:
-        int signatureCheckResult = decoder.validateLevel2(<provider>);   
+        int signatureCheckResult = decoder.validateLevel1(<provider>);   
 ```
 
 
