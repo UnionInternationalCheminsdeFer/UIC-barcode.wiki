@@ -39,7 +39,7 @@ Validate the level 1 signature (the only signature in a static frame barcode). R
         IDynamicFrame dynamicHeader = decoder.getDynamicFrame()
 ```
 
-## validate the signature of level 2 (in case of the dynamic frame only)
+## Validate the signature of level 2 (in case of the dynamic frame only)
 
 4. (dynamic frame only) Get the dynamic content
 
