@@ -10,7 +10,7 @@ Prepare the ticket data as FCB Flexible Content Barcode
 ## 2. Create an Encoder and add the ticket data and the version of the frame and the version of the FCB ticket data 
 
 ```java
-        Encoder encoder = new Encoder(ticket, layout, Encoder.UIC_BARCODE_TYPE_DYNAMIC, <frame version>, <FCB version>);
+        Encoder encoder = new Encoder(ticket, layout, Encoder.UIC_BARCODE_TYPE_DOSIPAS, <frame version>, <FCB version>);
 ```
 
 ## 3. Add the level 1 data 
