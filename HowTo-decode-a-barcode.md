@@ -11,22 +11,21 @@ Take the keyId from the static or dynamic frame and take the keyId to select the
 
 
 ```java
-      //with dynamic frame
-      decoder.getDynamicHeader().getLevel2Data().getLevel1Data().getKeyId();
-
-      //with static frame
-      decoder.getStaticFrame().getSignatureKey()
-
-      //planned for next version 
+      //get the keyId 
       String keyId = decoder.getLevel1KeyId();
+
+      //get the company code of the security provider responsible for the signature.
+      String companyCodeSecurityProvider = decoder.getSecurityProvider(); 
+
 ```
+With keyId and companyCodeSecurityProvider select the public key to be used for validation.
 
 Validate the level 1 signature (the only signature in a static frame barcode). Result codes are listed in class Constants.
 
 ```java
        int signatureCheckResult = decoder.validateLevel1(<publicKey>,<signing Algorithm OID (not needed for dynamic frames)>);
 
-       //using a specific Provider of the signature algorithm:
+       //using a specific Java Security Provider of the signature algorithm:
        int signatureCheckResult = decoder.validateLevel1(<publicKey>,<signing Algorithm OID (not needed for dynamic frames)>, <provider>);
 ```
 3. Get the content
