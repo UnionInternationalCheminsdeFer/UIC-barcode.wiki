@@ -15,7 +15,7 @@ Take the keyId from the static or dynamic frame and take the keyId to select the
       String keyId = decoder.getLevel1KeyId();
 
       //get the company code of the security provider responsible for the signature.
-      String companyCodeSecurityProvider = decoder.getSecurityProvider(); 
+      String companyCodeSecurityProvider = decoder.getLevel1SecurityProvider(); 
 
 ```
 With keyId and companyCodeSecurityProvider select the public key to be used for validation.
